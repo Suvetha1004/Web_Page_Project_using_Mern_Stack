@@ -1,0 +1,23 @@
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 50px;
+background:rgba(255,255,255,.1);
+backdrop-filter:blur(10px);
+}
+
+.logo{
+color:white;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.nav-links a:hover{
+color:yellow;
+}

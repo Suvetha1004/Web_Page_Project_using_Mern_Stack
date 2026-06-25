@@ -1,0 +1,34 @@
+.hero{
+text-align:center;
+padding:80px;
+color:white;
+}
+
+.hero h1{
+font-size:70px;
+}
+
+.stats{
+display:flex;
+justify-content:center;
+gap:20px;
+margin-top:40px;
+flex-wrap:wrap;
+}
+
+.card{
+width:220px;
+padding:20px;
+border-radius:20px;
+background:rgba(255,255,255,.15);
+backdrop-filter:blur(10px);
+}
+
+.explore-btn{
+margin-top:40px;
+padding:15px 30px;
+border:none;
+border-radius:10px;
+cursor:pointer;
+font-size:18px;
+}
